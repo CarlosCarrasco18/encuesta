@@ -1,0 +1,171 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color: #1f2933;
+  background-color: #f4f6f8;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+header,
+main,
+footer {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+header {
+  padding-top: 2.5rem;
+  padding-bottom: 1.5rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.2;
+  color: #2f5d8a;
+}
+
+header p {
+  margin: 0.25rem 0 0;
+  color: #52606d;
+}
+
+.panel {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-radius: 0.75rem;
+}
+
+.panel h2 {
+  margin: 0 0 1rem;
+  font-size: 1.375rem;
+}
+
+form p {
+  margin: 0 0 1rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+.register-form label,
+.admin-question-form label,
+.question-card label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.admin-question-form input[type="checkbox"] + label {
+  display: inline;
+  margin-left: 0.5rem;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+  color: inherit;
+  background-color: #ffffff;
+  border: 1px solid #9aa5b1;
+  border-radius: 0.5rem;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.hint {
+  margin-top: -0.75rem;
+  font-size: 0.875rem;
+  color: #52606d;
+}
+
+button {
+  padding: 0.625rem 1.25rem;
+  font: inherit;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #2f5d8a;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #244a6e;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid #f0b429;
+  outline-offset: 2px;
+}
+
+.question-card {
+  margin: 0 0 1rem;
+  padding: 1rem 1.25rem 1.25rem;
+  border: 1px solid #d9e2ec;
+  border-radius: 0.5rem;
+}
+
+.question-card:last-child {
+  margin-bottom: 0;
+}
+
+.question-card legend {
+  padding: 0 0.25rem;
+  font-weight: 600;
+}
+
+.question-card p {
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+  color: #52606d;
+}
+
+.choice-option {
+  padding: 0.25rem 0;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.choice-option input {
+  margin-right: 0.5rem;
+}
+
+footer {
+  padding-top: 0.5rem;
+  padding-bottom: 2.5rem;
+  font-size: 0.875rem;
+  text-align: center;
+  color: #52606d;
+}
+
+@media (max-width: 30rem) {
+  .panel {
+    padding: 1rem;
+  }
+
+  .question-card {
+    padding: 0.75rem 1rem 1rem;
+  }
+}
