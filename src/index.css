@@ -41,6 +41,16 @@ header p {
   color: #52606d;
 }
 
+header .progress {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  font-weight: 600;
+  color: #2f5d8a;
+  background-color: #e6eef6;
+  border-radius: 999px;
+}
+
 .panel {
   margin-bottom: 1.5rem;
   padding: 1.5rem;
@@ -108,8 +118,14 @@ button {
   cursor: pointer;
 }
 
-button:hover {
+button:hover:not(:disabled) {
   background-color: #244a6e;
+}
+
+button:disabled {
+  color: #52606d;
+  background-color: #d9e2ec;
+  cursor: not-allowed;
 }
 
 input:focus-visible,
